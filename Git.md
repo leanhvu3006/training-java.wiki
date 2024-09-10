@@ -9,4 +9,4 @@
 8. cherry-pick : Là một cách để checkout 1 commit bất kỳ tại 1 branch được chỉ định về branch hiện tại
 9. clone : lấy tài nguyên từ remote repo về local repo
 10. stash : lưu tạm những thay đổi mà không cần commit (stash pop, stash list, stash apply stash@{0})
-11. resolve conflict : khi 2 nhánh có chung thay đổi trên 1 dòng
+11. resolve conflict : khi 2 nhánh có chung thay đổi trên 1 dòng, compare giữa 2 nhánh và hợp nhất
