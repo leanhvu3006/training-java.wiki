@@ -1,4 +1,4 @@
-# Chỉ có 2 loại biến:
+# Biến trong java:
 * Biến nguyên thuỷ: int, float,...
 * Biến đối tượng: Integer, Float,...
 # Từ khoá this
@@ -46,3 +46,24 @@
 * hasCode là một phương thức được định nghĩa trong lớp Object và được sử dụng để trả về một giá trị băm (hash code) của đối tượng.
 * Note: 
   * hasCode giống nhau, chưa chắc giá trị(equals) đã giống nhau. Nhưng giá trị(equals) giống nhau thì hasCode chắc chắn sẽ giống nhau.
+# Đệ quy:
+* Là quá trình trong đó một phương thức gọi lại chính nó một cách liên tiếp.
+* Ví dụ: 
+`void getName() {  
+    // code
+    getName();
+} `
+# Wrapper:
+* Định nghĩa: là cơ chế để chuyển đổi kiểu dữ liệu nguyên thủy thành kiểu đối tượng và từ đối tượng thành kiểu dữ liệu nguyên thủy.
+* Autoboxing: kiểu nguyên thuỷ -> kiểu đối tượng. 
+`int primitiveInt = 10;
+        Integer boxedInt = primitiveInt; // Auto-boxing`
+* Unboxing: kiểu đối tượng -> kiểu nguyên thuỷ.
+`Integer anotherBoxedInt = new Integer(20);
+        int unboxedInt = anotherBoxedInt.intValue(); // Unboxing`
+# Instanceof: 
+* Định nghĩa: được sử dụng để kiểm tra một đối tượng có phải là thể hiển của một kiểu dữ liệu cụ thể không (lớp, lớp con, interface).
+# Java Regex hoặc Regular Expression (biểu thức chính quy):
+* Định nghĩa: là một API để định nghĩa một mẫu để tìm kiếm hoặc thao tác với chuỗi.
+* Ví dụ: 
+<img width="640" alt="Screenshot 2024-09-15 at 16 04 35" src="https://github.com/user-attachments/assets/39e1de8c-d10e-48cb-b8b5-dda7f29ce58d">
