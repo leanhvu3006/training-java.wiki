@@ -14,7 +14,8 @@
   * or:
 * Khác biệt map và flatMap:
   * map(): Sử dụng khi phép biến đổi không trả về Optional. Nếu trả về Optional, kết quả sẽ là một Optional lồng bên trong.
-  * flatMap(): Sử dụng khi phép biến đổi trả về một Optional, và nó làm phẳng kết quả để tránh tạo ra Optional lồng nhau. 
+  * flatMap(): Sử dụng khi phép biến đổi trả về một Optional, và nó làm phẳng kết quả để tránh tạo ra Optional lồng nhau.
+ 
     <img width="691" alt="Screenshot 2024-09-15 at 22 57 08" src="https://github.com/user-attachments/assets/b748b181-b715-4a03-a82f-6fd13516ef7a">
 * Khác biệt giữa orElse và orElseGet:
   * orElse(): Giá trị thay thế luôn được tính toán ngay lập tức, bất kể giá trị trong Optional có tồn tại hay không.
