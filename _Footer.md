@@ -1,3 +1,5 @@
 * ### [Git](https://github.com/leanhvu3006/training-java/wiki/Git)
 * ### [OOP](https://github.com/leanhvu3006/training-java/wiki/OOP)
 * ### [Collections-Framework](https://github.com/leanhvu3006/training-java/wiki/Collections-Framework)
+* ### [Optional](https://github.com/leanhvu3006/training-java/wiki/Optional)
+* ### [Java 8 to Java 21](https://github.com/leanhvu3006/training-java/wiki/Java-8-to-Java-21)
