@@ -8,6 +8,3 @@
 7. Advance: Spring configuration, Spring security(filter chain, jwt authentication, security config)
 8. Database access: JDBC, Hibernate, Spring JPA, Blazebit, QueryDSL, Criteria, Specification, Entity Manager
 9. Extra tools: mapstruct, querydsl, criteria builder, entity manager
-* [Git](https://github.com/leanhvu3006/training-java/wiki/Git)
-* [OOP](https://github.com/leanhvu3006/training-java/wiki/OOP)
-* [Collections-Framework](https://github.com/leanhvu3006/training-java/wiki/Collections-Framework)
