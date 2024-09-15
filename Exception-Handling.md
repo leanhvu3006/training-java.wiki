@@ -9,3 +9,6 @@
   * finally
   * throw
   * throws
+  
+  <img width="790" alt="Screenshot 2024-09-15 at 23 14 46" src="https://github.com/user-attachments/assets/3a9a6e24-8176-4a58-bb42-9098d0e35a94">
+
