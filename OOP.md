@@ -66,4 +66,11 @@
 # Java Regex hoặc Regular Expression (biểu thức chính quy):
 * Định nghĩa: là một API để định nghĩa một mẫu để tìm kiếm hoặc thao tác với chuỗi.
 * Ví dụ: 
-<img width="640" alt="Screenshot 2024-09-15 at 16 04 35" src="https://github.com/user-attachments/assets/39e1de8c-d10e-48cb-b8b5-dda7f29ce58d">
+<img width="640" alt="Screenshot 2024-09-15 at 16 04 35" src="https://github.com/user-attachments/assets/39e1de8c-d10e-48cb-b8b5-dda7f29ce58d">  
+
+# Inner class: 
+* Định nghĩa: là một lớp được định nghĩa bên trong một lớp khác.
+# Enum: 
+* Định nghĩa: là một kiểu dữ liệu đặc biệt dùng để định nghĩa tập hợp các hằng số (constant) cố định.
+* Tất cả hằng số của enum là public, static, and final.
+* Constructor enum luôn là private
