@@ -16,7 +16,7 @@
 * LTS Release: TS support and licenses.
 * Sealed Classes: Cho phép bạn hạn chế các lớp hoặc interface có thể kế thừa hoặc triển khai.
 * Pattern Matching for instanceof: Cung cấp cách đơn giản hơn để kiểm tra và ép kiểu đối tượng.
-* Records: Cung cấp một cú pháp mới để tạo các lớp dữ liệu không thay đổi. 
+* Records: Cung cấp một cú pháp mới để tạo các lớp dữ liệu không thay đổi.  
 `record Person(String name, int age) {}`
 * Text Blocks: Cung cấp cú pháp mới để xử lý các chuỗi đa dòng.  
 `String textBlock = """
