@@ -5,3 +5,5 @@
 * ### [Java 8 to Java 21](https://github.com/leanhvu3006/training-java/wiki/Java-8-to-Java-21)
 * ### [Exception-Handling](https://github.com/leanhvu3006/training-java/wiki/Exception-Handling)
 * ### [IO and File handling](https://github.com/leanhvu3006/training-java/wiki/I-O-and-File-Handling)
+* ### [Lambda-Expressions-and-Streams](https://github.com/leanhvu3006/training-java/wiki/Lambda-Expressions-and-Streams)
+* ### [Generics](https://github.com/leanhvu3006/training-java/wiki/Generics)
