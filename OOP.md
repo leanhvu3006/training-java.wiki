@@ -1,4 +1,4 @@
-# Biến trong java:
+# Biến trong java
 * Biến nguyên thuỷ: int, float,...
 * Biến đối tượng: Integer, Float,...
 # Từ khoá this
@@ -23,10 +23,10 @@
 4. Note: 
 * Method không static có thể gọi được static, nhưng method có static chỉ có thể gọi static.
 * Từ khóa this và super không thể được sử dụng trong ngữ cảnh static trong Java.
-# Access Modifier trong java:
+# Access Modifier trong java
 <img width="780" alt="Screenshot 2024-09-15 at 15 04 54" src="https://github.com/user-attachments/assets/2e21f49d-772c-430f-921e-2fdd3b968241">
 
-# Interface trong java:
+# Interface trong java
 * Là một bản thiết kế của một lớp. Nó chỉ có các phương thức trừu tượng.
 * Note: 
   * Không có constructor.
@@ -35,25 +35,25 @@
   * Không khai báo access modifier thì interface mặc định là **public** còn class bình thường là **default**.
   * Một interface có thể extends nhiều interface.
   * Functional interface là interface **chỉ có duy nhất một abstract method**(Function, Predicate, Consumer, Supplier).
-# Abstract trong java: 
+# Abstract trong java
 * Một lớp được khai báo với từ khóa abstract.
 * Có thể có abstract method hoặc không.
 * Abstract method thì có tính chất như abstract method trong interface.
 * Abstract method được override lại với lớp con extends nó.
-# Khác biệt so sánh ==, equals, hasCode:
+# Khác biệt so sánh ==, equals, hasCode
 * == so sánh địa chỉ bộ nhớ.
 * equals so sánh giá trị.
 * hasCode là một phương thức được định nghĩa trong lớp Object và được sử dụng để trả về một giá trị băm (hash code) của đối tượng.
 * Note: 
   * hasCode giống nhau, chưa chắc giá trị(equals) đã giống nhau. Nhưng giá trị(equals) giống nhau thì hasCode chắc chắn sẽ giống nhau.
-# Đệ quy:
+# Đệ quy
 * Là quá trình trong đó một phương thức gọi lại chính nó một cách liên tiếp.
 * Ví dụ: 
 `void getName() {  
     // code
     getName();
 } `
-# Wrapper:
+# Wrapper
 * Định nghĩa: là cơ chế để chuyển đổi kiểu dữ liệu nguyên thủy thành kiểu đối tượng và từ đối tượng thành kiểu dữ liệu nguyên thủy.
 * Autoboxing: kiểu nguyên thuỷ -> kiểu đối tượng. 
 `int primitiveInt = 10;
@@ -61,16 +61,16 @@
 * Unboxing: kiểu đối tượng -> kiểu nguyên thuỷ.
 `Integer anotherBoxedInt = new Integer(20);
         int unboxedInt = anotherBoxedInt.intValue(); // Unboxing`
-# Instanceof: 
+# Instanceof
 * Định nghĩa: được sử dụng để kiểm tra một đối tượng có phải là thể hiển của một kiểu dữ liệu cụ thể không (lớp, lớp con, interface).
-# Java Regex hoặc Regular Expression (biểu thức chính quy):
+# Java Regex hoặc Regular Expression (biểu thức chính quy)
 * Định nghĩa: là một API để định nghĩa một mẫu để tìm kiếm hoặc thao tác với chuỗi.
 * Ví dụ: 
 <img width="640" alt="Screenshot 2024-09-15 at 16 04 35" src="https://github.com/user-attachments/assets/39e1de8c-d10e-48cb-b8b5-dda7f29ce58d">  
 
-# Inner class: 
+# Inner class
 * Định nghĩa: là một lớp được định nghĩa bên trong một lớp khác.
-# Enum: 
+# Enum
 * Định nghĩa: là một kiểu dữ liệu đặc biệt dùng để định nghĩa tập hợp các hằng số (constant) cố định.
 * Tất cả hằng số của enum là public, static, and final.
 * Constructor enum luôn là private
