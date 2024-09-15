@@ -11,4 +11,4 @@
 5. Wildcard (Ký tự đại diện): `public static void printNumbers(List<? super Number> list)`
 6. Generic Object: `Box<Integer> intBox`
 * Note: Chỉ áp dụng cho đối tượng, không áp dụng cho biến primitive. Không thể compile. 
- Ví dụ: `List<int> list = new ArrayList<>();`
+  * Ví dụ: `List<int> list = new ArrayList<>();`
