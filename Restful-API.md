@@ -6,6 +6,6 @@
   * PATCH: Khá giống như PUT(chỉ update những trường muốn cập nhật).
 * Header: trong các giao tiếp HTTP là các cặp key-value chứa thông tin giao tiếp giữa client và server
 * Request body: được truyền từ client xuống bằng json.
-* Request parameter: được truyền từ client xuống bằng cặp key-value({{baseURL}}?name=vule&age=29).
+* Request parameter: được truyền từ client xuống bằng cặp key-value(https://example.com?name=vule&age=29).
 * Path Variable: Nó là 1 phần của URL để truyền giá trị (https://example.com/api/users/123).
 * MultipartFile: Dùng để đọc dữ liệu file(@RequestParam("file") MultipartFile file).
