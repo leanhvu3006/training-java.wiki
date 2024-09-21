@@ -25,6 +25,13 @@
   * InitializingBean: Phương thức afterPropertiesSet() sẽ được gọi sau khi tất cả các phụ thuộc đã được tiêm vào bean
   * DisposableBean: Phương thức destroy() sẽ được gọi để làm sạch tài nguyên trước khi bean bị hủy
     <img width="650" alt="Screenshot 2024-09-21 at 17 42 54" src="https://github.com/user-attachments/assets/f60c86fb-1ad5-4e7e-a127-fa83406bac22">
+* Bean Scope trong Spring: 
+  * Singleton: Chỉ tạo 1 bean và sử dụng xuyên suốt.
+  * Prototype: Mỗi lần được gọi sẽ tạo ra 1 bean mới.
+  * Request: Giống Prototype với mỗi lần có http request.
+  * Session: Giống Prototype với mỗi lần có http session.
+  * Global-Session: Được sử dụng để tạo global sesion bean cho các ứng dụng Portlet.
+  <img width="408" alt="Screenshot 2024-09-21 at 17 51 06" src="https://github.com/user-attachments/assets/5b2687d1-c3b6-4d28-af7f-bd8eed1e4e1f">
 
 * Reference link : https://techmaster.vn/posts/37937/tim-hieu-ve-bean-trong-springboot#:~:text=Bean%20l%C3%A0%20g%C3%AC%3F,%C4%91%E1%BB%81u%20%C4%91%C6%B0%E1%BB%A3c%20g%E1%BB%8Di%20l%C3%A0%20Bean.
 
