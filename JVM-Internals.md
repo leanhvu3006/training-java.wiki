@@ -27,4 +27,5 @@
     * Copying: Thuật toán này tách bộ nhớ thành hai phần. Một phần được sử dụng để lưu trữ các đối tượng đang được sử dụng. Còn lại được sử dụng để lưu trữ các đối tượng không còn sử dụng. Sau đó, sao chép các đối tượng đang sử dụng sang một phần của bộ nhớ . Chúng sẽ được giải phóng phần bộ nhớ còn lại.
     * Generational: Thuật toán này sử dụng việc phân loại các đối tượng theo tuổi để quản lý bộ nhớ. Các đối tượng mới được tạo ra được lưu trữ trong một vùng bộ nhớ được gọi là “eden space”.
 Sau đó, các đối tượng được chuyển sang vùng bộ nhớ “survivor space” khi sống sót qua một lần quét. Các đối tượng có tuổi cao hơn được chuyển sang vùng bộ nhớ “old generation”. Khi bộ nhớ “eden space” hoặc “survivor space” đầy, GC sẽ chuyển các đối tượng sang vùng bộ nhớ khác.
+* Refer: https://lanit.com.vn/jvm-la-gi-cach-hoat-dong-cua-java-virtual-machine-jvm.html
   
