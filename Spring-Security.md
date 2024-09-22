@@ -69,4 +69,7 @@
     * Cookies cũng có thể được cấu hình với thời gian sống (Max-Age hoặc Expires), giúp quản lý thời gian sống của token một cách tự động.
     * Dễ quản lý và xoá khi đăng xuất.
   <img width="808" alt="Screenshot 2024-09-21 at 14 39 39" src="https://github.com/user-attachments/assets/6004c7cf-2969-4519-8843-e09da7c1d299">
+* RefreshToken: khi token expire.
+* PrivateKey/PublicKey: Dùng private key encrypt, và dùng public key để decrypt
+* SecretKey: Dùng chung.
 
